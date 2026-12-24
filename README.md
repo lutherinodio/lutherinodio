@@ -8,9 +8,17 @@
   I build tools that think, search, and ship — AI coding agents, search engines, and the plumbing that connects them.
 </p>
 
+<p align="center">
+  <img src="assets/aurora.svg" width="600" alt="Aurora banner" />
+</p>
+
+<p align="center">
+  <img src="assets/wave.svg" width="600" alt="Animated wave divider" />
+</p>
+
 ---
 
-### 🚀 What I'm working on
+### 🚀 <img src="assets/pulse.svg" width="12" alt="" /> What I'm working on
 
 - **My-Coder** — a personal build of AntiGem: AI coding agents, a real Linux terminal, a code editor, and a browser, all on Android. _Kotlin_
 - **Aurevena Search** — keyless web/news/arXiv search with Markdown/PDF/YouTube extraction, HaGeZi vetting, MiniLM-L6 reranking, and a runtime-customizable MCP bridge. _JavaScript_
@@ -56,5 +64,9 @@
 ---
 
 <p align="center">
-  <i>Thanks for stopping by — always exploring, always updating.</i>
+  <img src="assets/wave.svg" width="600" alt="" />
+</p>
+
+<p align="center">
+  <img src="assets/pulse.svg" width="12" alt="" /> <i>Thanks for stopping by — always exploring, always updating.</i>
 </p>
