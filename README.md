@@ -1,8 +1,11 @@
 <h1 align="center">Hi there, I'm Luther 👋</h1>
-<h3 align="center">AI developer with a specific curiosity — and an always-updating maintenance habit.</h3>
 
 <p align="center">
-  I build tools that think, search, and ship: AI coding agents, search engines, and the plumbing that connects them.
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=AI+Developer;Tool+Builder;Local-First+Search+Enthusiast;Always+Curious%2C+Always+Updating" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  I build tools that think, search, and ship — AI coding agents, search engines, and the plumbing that connects them.
 </p>
 
 ---
@@ -41,6 +44,13 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=lutherinodio&hide_border=true" alt="GitHub streak" />
+</p>
+
+### 🐍 Contribution snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lutherinodio/lutherinodio/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="Contribution snake (light)" />
+  <img src="https://raw.githubusercontent.com/lutherinodio/lutherinodio/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Contribution snake (dark)" />
 </p>
 
 ---
