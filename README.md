@@ -1,7 +1,7 @@
-<h1 align="center">Hi there, I'm Luther 👋</h1>
+<h1 align="center">Luther A. Inodio</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=AI+Developer;Tool+Builder;Local-First+Search+Enthusiast;Always+Curious%2C+Always+Updating" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=AI+Developer;Tool+Builder;Local-First+Search+Enthusiast;Always+Curious%2C+Always+Updating" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -9,27 +9,33 @@
 </p>
 
 <p align="center">
-  <img src="assets/aurora.svg" width="600" alt="Aurora banner" />
+  <img src="assets/banner.svg" width="640" alt="Animated aurora banner" />
 </p>
 
+<!-- Seasonal decoration: this block can be removed after the holidays -->
 <p align="center">
-  <img src="assets/wave.svg" width="600" alt="Animated wave divider" />
+  <img src="assets/christmas.svg" width="640" alt="Merry Christmas — animated snowfall banner" />
 </p>
+<!-- /Seasonal decoration -->
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-### 🚀 <img src="assets/pulse.svg" width="12" alt="" /> What I'm working on
+<h3 align="center">What I'm working on</h3>
 
 - **My-Coder** — a personal build of AntiGem: AI coding agents, a real Linux terminal, a code editor, and a browser, all on Android. _Kotlin_
 - **Aurevena Search** — keyless web/news/arXiv search with Markdown/PDF/YouTube extraction, HaGeZi vetting, MiniLM-L6 reranking, and a runtime-customizable MCP bridge. _JavaScript_
 
-### 🧠 What I care about
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<h3 align="center">What I care about</h3>
 
 - Agentic tooling that respects the developer's flow
 - Local-first search and retrieval (keyless, private, fast)
 - Software that maintains itself — small, verifiable, always updated
 
-### 🛠️ Tech I reach for
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<h3 align="center">Tech I reach for</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
@@ -40,7 +46,9 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-### 📊 GitHub stats
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<h3 align="center">GitHub stats</h3>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=lutherinodio&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub stats" />
@@ -54,19 +62,15 @@
   <img src="https://streak-stats.demolab.com/?user=lutherinodio&hide_border=true" alt="GitHub streak" />
 </p>
 
-### 🐍 Contribution snake
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<h3 align="center">Contribution snake</h3>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/lutherinodio/lutherinodio/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="Contribution snake (light)" />
   <img src="https://raw.githubusercontent.com/lutherinodio/lutherinodio/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Contribution snake (dark)" />
 </p>
 
----
-
 <p align="center">
-  <img src="assets/wave.svg" width="600" alt="" />
-</p>
-
-<p align="center">
-  <img src="assets/pulse.svg" width="12" alt="" /> <i>Thanks for stopping by — always exploring, always updating.</i>
+  <i>Thanks for stopping by — always exploring, always updating.</i>
 </p>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="20" viewBox="0 0 900 20" role="img" aria-label="Animated divider">
+  <defs>
+    <linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#36BCF7" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7F52FF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#36BCF7" stop-opacity="0"/>
+      <animate attributeName="x1" values="-300;900" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1200" dur="3.2s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect y="9" width="900" height="2" rx="1" fill="#21262d"/>
+  <rect y="9" width="900" height="2" rx="1" fill="url(#sweep)"/>
+</svg>
