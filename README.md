@@ -8,10 +8,6 @@
   I build tools that think, search, and ship — AI coding agents, search engines, and the plumbing that connects them.
 </p>
 
-<p align="center">
-  <img src="assets/banner.svg" width="640" alt="Animated aurora banner" />
-</p>
-
 <!-- Seasonal decoration: this block can be removed after the holidays -->
 <p align="center">
   <img src="assets/christmas.svg" width="640" alt="Merry Christmas — animated snowfall banner" />
